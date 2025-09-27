@@ -1,0 +1,23 @@
+{
+  "name": "gigcampus",
+  "version": "1.0.0",
+  "description": "A hyperlocal student freelance hub",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && nodemon index.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "start": "cd server && node index.js",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "setup": "node setup.js",
+    "clean": "rm -rf node_modules server/node_modules client/node_modules",
+    "reset": "npm run clean && npm run install-all"
+  },
+  "keywords": ["freelance", "student", "marketplace", "gig"],
+  "author": "GigCampus Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
